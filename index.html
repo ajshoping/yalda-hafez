@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171429">
+<meta name="description" content="فال حافظ شب یلدا؛ انتخاب تصادفی از ۴۹۵ غزل، همراه با شعر، برداشت ادبی و دکلمه صوتی.">
+<title>فال حافظ | شب یلدا</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--night:#171429;--night2:#211a35;--plum:#34213d;--gold:#e4c487;--gold2:#b8894b;--cream:#fff3dc;--muted:#c9b99d;--red:#9f3447;--glass:rgba(255,249,235,.055);--line:rgba(228,196,135,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--cream);font-family:Vazirmatn,Tahoma,sans-serif;background:radial-gradient(ellipse at 50% -10%,#57354d 0%,#2a203b 34%,var(--night) 76%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.24;background-image:radial-gradient(circle at 20% 15%,#f2d89a 0 1px,transparent 1.6px),radial-gradient(circle at 74% 31%,#f2d89a 0 1px,transparent 1.6px),radial-gradient(circle at 42% 72%,#f2d89a 0 1px,transparent 1.6px);background-size:120px 130px,170px 180px,210px 200px}
+.wrap{width:min(920px,100%);margin:auto;padding:26px 18px 50px}.top{text-align:center;padding:15px 0 25px}.kicker{color:var(--gold);font-size:12px;letter-spacing:3px}.top h1{font-family:Amiri,serif;font-size:clamp(39px,8vw,66px);line-height:1.15;margin:7px 0 5px;color:#f7e4ba;font-weight:700;text-shadow:0 6px 35px #0008}.top .sub{color:var(--muted);font-size:14px}.fruit{font-size:30px;margin:12px 0 3px;filter:drop-shadow(0 5px 12px #0008)}.flourish{color:var(--gold);font-size:23px;margin-top:8px;opacity:.9}
+.panel{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:29px;padding:clamp(20px,4.7vw,44px);background:linear-gradient(145deg,rgba(56,39,62,.91),rgba(27,24,46,.96));box-shadow:0 28px 85px #05040e8c,inset 0 1px #fff1}.panel:before,.panel:after{position:absolute;color:#e4c48718;font-size:95px;line-height:1;pointer-events:none}.panel:before{content:"❧";top:-15px;right:4px}.panel:after{content:"❧";bottom:-37px;left:8px;transform:rotate(180deg)}
+.statusrow{display:flex;justify-content:center;align-items:center;gap:9px;flex-wrap:wrap}.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid #e4c48766;border-radius:99px;color:var(--gold);font-size:12px;padding:7px 13px;background:#1a172d88}.chip .dot{width:7px;height:7px;border-radius:50%;background:#a5d6a7;box-shadow:0 0 9px #a5d6a799}.title{text-align:center;margin:20px auto 8px;max-width:760px}.title h2{font-family:Amiri,serif;font-size:clamp(27px,5vw,39px);line-height:1.55;color:#f5dfad;margin:0 0 5px}.title p{margin:0;color:#bdad94;font-size:12px}.ornament{display:flex;align-items:center;gap:14px;justify-content:center;margin:23px 0;color:var(--gold)}.ornament:before,.ornament:after{content:"";width:25%;height:1px;background:linear-gradient(90deg,transparent,#b88e56)}.ornament:after{transform:rotate(180deg)}
+.poem{max-width:750px;margin:0 auto;text-align:center;font-family:Amiri,serif;font-size:clamp(21px,4vw,27px);line-height:2.05;color:#fff4df;white-space:pre-line}.poem .line{display:block}.interpret{margin:26px auto 0;max-width:760px;padding:21px 22px;border-radius:19px;border:1px solid #e4c4872b;background:linear-gradient(145deg,#fff8e909,#09081624);position:relative}.interpret h3{margin:0 0 10px;color:var(--gold);font-size:17px}.interpret p{margin:0;color:#ede2ce;line-height:2.05;font-size:14px}.interpret .note{font-size:11px;color:#b9aa91;margin-top:12px;padding-top:10px;border-top:1px solid #e4c48720}
+.audio-box{margin:24px auto 0;max-width:680px;text-align:center;padding:16px;border:1px solid #e4c48730;border-radius:18px;background:#100f201f}.audio-label{color:var(--gold);font-size:13px;font-weight:600;margin-bottom:8px}.audio-help{font-size:11px;color:#b9aa91;margin:7px 0 0}audio{display:block;width:100%;height:40px;max-width:540px;margin:9px auto 0;filter:sepia(.25)}
+.buttons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:23px 0 0;position:relative;z-index:1}button{font-family:Vazirmatn,sans-serif;font-weight:700;font-size:13px;border-radius:99px;padding:12px 21px;cursor:pointer;transition:transform .18s,filter .18s;border:0}button:hover{transform:translateY(-2px);filter:brightness(1.08)}button:focus-visible{outline:2px solid #fff;outline-offset:3px}.primary{color:#281b2b;background:linear-gradient(135deg,#f3dca7,#bc8b4b);box-shadow:0 8px 22px #bd934d42}.secondary{background:#ffffff0b;border:1px solid #e4c48770;color:var(--cream)}
+#loading{max-width:650px;margin:18px auto 0;text-align:center;color:var(--gold);font-size:13px}#error{display:none;max-width:690px;margin:18px auto 0;padding:14px 17px;border-radius:14px;border:1px solid #e9a1a155;background:#8e304022;color:#ffdddc;font-size:12px;line-height:1.9;text-align:center}.loader{display:inline-block;width:14px;height:14px;border:2px solid #e4c48755;border-top-color:var(--gold);border-radius:50%;vertical-align:middle;margin-left:8px;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.foot{text-align:center;color:#a99b83;font-size:11px;line-height:2;margin:20px auto 0}.foot b{color:#dec18c;font-weight:500}.source{font-size:10px;color:#857b70;margin-top:7px}.sharetoast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#f2dfb6;color:#241a2c;border-radius:99px;padding:10px 17px;font-size:12px;box-shadow:0 8px 28px #0007;transition:.25s;z-index:10}.sharetoast.show{opacity:1;transform:translate(-50%,0)}.hidden{display:none!important}
+@media(max-width:550px){.wrap{padding:14px 11px 32px}.top{padding:11px 0 19px}.panel{border-radius:22px;padding:20px 15px}.poem{line-height:1.95}.interpret{padding:16px}.buttons button{flex:1 1 145px}.statusrow{gap:6px}.chip{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="kicker">آیین دیرینِ شب چله</div>
+    <div class="fruit" aria-hidden="true">🍉　🍎　✨</div>
+    <h1>فال حافظ شب یلدا</h1>
+    <div class="sub">نیت کن؛ شاید این غزل، چراغی برای اندیشه‌ات باشد</div>
+    <div class="flourish">❧ ❦ ❧</div>
+  </header>
+
+  <main class="panel" aria-live="polite">
+    <div class="statusrow">
+      <span class="chip"><span class="dot"></span><span id="number">در حال آماده‌سازی</span></span>
+      <span class="chip" id="countChip">بانک ۴۹۵ غزل</span>
+    </div>
+    <section class="title">
+      <h2 id="poemTitle">دیوان حافظ در حال گشوده شدن است…</h2>
+      <p>خواجه شمس‌الدین محمد حافظ شیرازی</p>
+    </section>
+    <div class="ornament">❦</div>
+    <section class="poem" id="poemText">کمی صبر کن؛ غزل تو در راه است…</section>
+
+    <section class="interpret" id="interpretBox">
+      <h3>✧ برداشت حافظانه برای نیت تو</h3>
+      <p id="interpretText">با خواندن غزل، برداشت ادبی آن نیز اینجا نمایان می‌شود.</p>
+      <div class="note">این نوشته برداشت ادبی از مضمون شعر است؛ نه پیش‌گویی قطعی و نه جایگزین تصمیم‌گیری آگاهانه.</div>
+    </section>
+
+    <section class="audio-box" id="audioBox">
+      <div class="audio-label">♫ دکلمه همین غزل</div>
+      <audio id="audio" controls preload="none" playsinline>
+        مرورگر شما از پخش صوت پشتیبانی نمی‌کند.
+      </audio>
+      <div class="audio-help" id="audioHelp">برای پخش خودکار تلاش می‌کنیم؛ اگر مرورگر اجازه ندهد، دکمه پخش را لمس کن.</div>
+    </section>
+
+    <div class="buttons">
+      <button class="primary" id="newFortune">🍉 فال دیگری بگیر</button>
+      <button class="secondary" id="shareFortune">↗ اشتراک‌گذاری فال</button>
+      <button class="secondary" id="copyFortune">کپی متن فال</button>
+    </div>
+  </main>
+
+  <div id="loading"><span class="loader"></span> در حال دریافت دیوان و آماده‌سازی فال تصادفی…</div>
+  <div id="error" role="alert"></div>
+  <footer class="foot">
+    <div>بلندترین شب سال، بهانه‌ای برای کنار هم بودن و شنیدن شعرهای ماندگار</div>
+    <b>یلدایتان سرشار از مهر و روشنایی ♥</b>
+    <div class="source">متن غزل‌ها: بانک عمومی FalGir · دکلمه: پیوند صوتی صفحات دیوان حافظ · طراحی: نسخه اختصاصی یلدا</div>
+  </footer>
+</div>
+<div class="sharetoast" id="toast">انجام شد</div>
+
+<script>
+'use strict';
+const DATA_URLS = [
+  'https://cdn.jsdelivr.net/gh/0xramin/FalGir@main/hafez.json',
+  'https://raw.githubusercontent.com/0xramin/FalGir/main/hafez.json',
+  'https://raw.githubusercontent.com/ramin-mahmoodi/FalGir/main/hafez.json'
+];
+const AUDIO_URLS = n => [
+  `https://cdn.jsdelivr.net/gh/0xramin/FalGir@main/audio/${n}.mp3`,
+  `https://raw.githubusercontent.com/0xramin/FalGir/main/audio/${n}.mp3`,
+  `https://raw.githubusercontent.com/ramin-mahmoodi/FalGir/main/audio/${n}.mp3`
+];
+const $ = id => document.getElementById(id);
+let ghazals = [];
+let current = null;
+let previousNumber = null;
+
+const THEMES = [
+ {id:'love',words:['عشق','عاشق','یار','جانان','وصال','هجر','فراق','دیدار','دلبر','زلف','چشم','لب','معشوق','جفا','وفا','آغوش','وصل'],title:'دلتنگی، مهر و پیوند',body:'در فضای این غزل، دل در جست‌وجوی پیوندی عمیق و صادقانه است. پیام شعر این است که رابطه‌های ارزشمند با توجه، وفاداری و گفت‌وگوی روشن جان می‌گیرند؛ نه با حدس زدن و خاموش ماندن.',advice:'در نیت عاطفی‌ات، احساس خود را محترمانه و بی‌شتاب بیان کن. به جای چسبیدن به نشانه‌های مبهم، به رفتار پایدار و صداقت دو طرف نگاه کن. اگر فاصله‌ای هست، هم دلتنگی را ببین و هم حرمت و آرامش خودت را نگه دار.',wish:'راه نزدیک شدن دل‌ها از مهربانی می‌گذرد؛ اما مهربانی باید همراه با عزت نفس باشد.'},
+ {id:'patience',words:['صبر','شکیب','غم','اندوه','درد','رنج','بلا','شب','موج','طوفان','مشکل','محنت','خون','اشک','آه','فراق','بیم'],title:'شکیبایی در روزهای دشوار',body:'این غزل از گذر کردن از تنگناها و سبک نشدن در برابر دشواری سخن می‌گوید. سختی امروز تمام حقیقت زندگی نیست؛ گاهی آنچه اکنون سنگین به نظر می‌رسد، با زمان، تجربه و کمک گرفتن از دیگران روشن‌تر می‌شود.',advice:'برای نیتت یک قدم کوچک و عملی انتخاب کن و از تصمیم‌های عجولانه در اوج نگرانی بپرهیز. اگر مسئله‌ای بیرون از توان توست، آن را با فردی قابل اعتماد در میان بگذار. پایداری به معنای تحمل بی‌پایان رنج نیست؛ گاهی تغییر مسیر هم شجاعت می‌خواهد.',wish:'قرار نیست همه مسیر را همین امشب ببینی؛ کافی است قدم بعدی را روشن انتخاب کنی.'},
+ {id:'opportunity',words:['بخت','دولت','طالع','سحر','صبح','مژده','بهار','گل','نسیم','صبا','وقت','امروز','عمر','فرصت','خرمی','شکوفه','نوید'],title:'فرصت تازه و گشایش',body:'تصویر غالب این غزل، حرکت و گشوده شدن دریچه‌ای تازه است. شعر یادآوری می‌کند که فرصت‌ها همیشه با نشانه‌ای بزرگ از راه نمی‌رسند؛ گاه در یک آشنایی، یک گفت‌وگو یا تصمیمی به‌موقع پنهان‌اند.',advice:'اگر در انتظار نتیجه‌ای هستی، در کنار امید، سهم خودت را هم انجام بده. زمان مناسب را با آماده بودن و پیگیری می‌توان بهتر شناخت. فرصت خوب را از وعده‌های بی‌پشتوانه جدا کن و پیش از تعهد، جزئیات را بسنج.',wish:'امیدت را زنده نگه دار و برای رسیدن به خواسته‌ات آماده و هوشیار بمان.'},
+ {id:'honesty',words:['ریا','زاهد','صوفی','خرقه','محتسب','واعظ','تزویر','ظاهر','باطن','نفاق','سالوس','پرده','عیب','عیب‌جو','تقوا','رندی'],title:'صداقت و رهایی از ظاهرسازی',body:'حافظ در چنین فضایی میان ظاهر و حقیقت فاصله می‌گذارد و ارزش صداقت درونی را یادآوری می‌کند. این غزل دعوتی است به اینکه به جای نمایش پسندیده بودن، با خود و دیگران روراست باشیم و اسیر قضاوت‌های سطحی نشویم.',advice:'در تصمیمی که پیش رو داری، ببین کدام انتخاب با ارزش‌های واقعی تو سازگارتر است. نه برای راضی کردن همه نقش بازی کن و نه از نقد منصفانه فرار کن. صداقت را با مهربانی همراه کن تا حرف درست، بی‌دلیل زخمی نکند.',wish:'سبک‌تر می‌شوی وقتی لازم نباشد چیزی غیر از خود واقعی‌ات نشان بدهی.'},
+ {id:'wisdom',words:['عقل','دل','جان','راز','معرفت','خرد','آینه','راه','منزل','عبرت','حقیقت','خویش','خود','دانش','نظر','بینش'],title:'خودشناسی و روشن‌بینی',body:'این غزل بیش از آنکه پاسخ را بیرون از تو بجوید، نگاهت را به درون برمی‌گرداند. گاهی مسئله با اطلاعات بیشتر حل نمی‌شود؛ لازم است خواسته، ترس و انگیزه واقعی خود را بی‌تعارف بشناسی.',advice:'پیش از تصمیم نهایی، خواسته اصلی‌ات را در یک جمله بنویس. سپس جدا کن چه چیزی واقعاً در اختیار توست و چه چیزی به انتخاب دیگران یا گذر زمان وابسته است. از تجربه اهل خرد استفاده کن، اما مسئولیت انتخاب را به دیگران نسپار.',wish:'پاسخ روشن‌تر می‌شود وقتی پرسش درست‌تری از خودت بپرسی.'},
+ {id:'joy',words:['می','باده','جام','ساقی','طرب','شادی','شاد','گلشن','بزم','نغمه','بلبل','رقص','سرو','بهار','گل','عیش'],title:'شادی، دوستی و قدر لحظه‌ها',body:'در این غزل نشانی از سرزندگی و لذت بردن از زیبایی‌های زندگی دیده می‌شود. پیام آن می‌تواند این باشد که در میان مسئولیت‌ها، سهمی هم برای شادی، دوستی و نفس تازه کردن کنار بگذاری.',advice:'برای نیتت فقط نتیجه نهایی را معیار خوشبختی قرار نده. مسیر را هم با لحظه‌های کوچک و رابطه‌های سالم غنی کن. دیداری ساده، قدردانی از یک عزیز یا شروع دوباره یک علاقه قدیمی می‌تواند حال و هوایت را بهتر کند.',wish:'گاهی روشنایی زندگی در همان لحظه‌ای است که به خودت اجازه خوشحال بودن می‌دهی.'},
+ {id:'generosity',words:['کرم','بخش','لطف','مهر','وفا','دعا','نیاز','فقیر','درویش','همت','یاری','دستگیر','رحم','احسان','بخشش'],title:'مهربانی، یاری و بخشندگی',body:'این غزل یادآور ارزش لطف و دستگیری است؛ اینکه بزرگی آدم‌ها تنها به داشته‌هایشان نیست، به اندازه مهربانی و اثری است که بر زندگی دیگران می‌گذارند.',advice:'در نیتت ببین چه کسی یا چه رابطه‌ای به توجهی صادقانه نیاز دارد. کمک کردن را با حفظ مرزهای سالم همراه کن و از خودت نیز غافل نشو. گاهی یک عذرخواهی، تشکر یا قدم کوچک برای آشتی، بیش از انتظار کشیدن اثر دارد.',wish:'هرجا می‌توانی گرهی را با مهربانی باز کن؛ بی‌آنکه خودت را فراموش کنی.'},
+ {id:'change',words:['سفر','ره','راه','منزل','محمل','کوچ','گذر','باد','کشتی','دریا','موج','کاروان','قافله','حرکت','قدم'],title:'تغییر مسیر و انتخاب سنجیده',body:'تصویر راه و سفر در این غزل می‌تواند نشانه دوره‌ای از جابه‌جایی، تغییر یا عبور از وضعی آشنا باشد. تغییر همیشه آسان نیست، اما ماندن صرفاً از ترس ناشناخته‌ها هم پاسخ همیشگی نیست.',advice:'اگر بر سر دوراهی هستی، پیش از حرکت مقصد، هزینه و توان خود را روشن کن. از تصمیم ناگهانی بپرهیز، اما آماده باش وقتی شواهد کافی شد، قدم اول را برداری. مسیر درست الزاماً بی‌دردسرترین مسیر نیست؛ باید با ارزش‌ها و شرایط تو سازگار باشد.',wish:'با آگاهی حرکت کن؛ نه از روی ترس بمان و نه از روی هیجان بشتاب.'}
+];
+const DEFAULT_THEME={id:'balance',title:'اعتدال و آرامش درونی',body:'این غزل دعوتی است به مکث کردن و دیدن ماجرا از زاویه‌ای وسیع‌تر. هر اتفاقی فقط یک رویه ندارد؛ معنای آن به نیت، رفتار و انتخاب‌های بعدی تو نیز وابسته است.',advice:'برای نیتی که در دل داری، میان امید و واقع‌بینی تعادل برقرار کن. آنچه را می‌توانی اصلاح کنی با آرامش پیگیری کن و آنچه در اختیار تو نیست به زمان بسپار. تصمیم مهم را با عجله و تنها بر پایه یک نشانه نگیر.',wish:'آرامش از روشن شدن همه پاسخ‌ها نمی‌آید؛ گاهی از درست قدم برداشتن با دانسته‌های امروز آغاز می‌شود.'};
+
+function normalize(s){return String(s||'').replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[\u064B-\u065F]/g,'').replace(/\u200c/g,' ').toLowerCase();}
+function scoreThemes(poem){
+ const text=normalize((poem.title||'')+' '+(poem.poem_text||''));
+ return THEMES.map(t=>{let score=0;for(const w of t.words){const escaped=normalize(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');const re=new RegExp(escaped,'g');const m=text.match(re);if(m)score+=m.length;}return {theme:t,score};}).sort((a,b)=>b.score-a.score);
+}
+function stableVariant(n,mod){return ((Number(n)||1)*37+13)%mod;}
+function makeInterpretation(poem){
+ const ranking=scoreThemes(poem); const t=ranking[0]?.score?ranking[0].theme:DEFAULT_THEME;
+ const second=ranking[1]?.score>=2?ranking[1].theme:null;
+ const title=(poem.title||'این غزل').replace(/^غزل شماره\s*\d+\s*[–-]\s*/,'').trim();
+ const firstBeyt=Array.isArray(poem.beyts)&&poem.beyts[0] ? poem.beyts[0].mesra1 : '';
+ const openings=[`غزل «${title}» را می‌توان از دریچهٔ ${t.title} خواند.`,`در غزل «${title}»، یکی از پیام‌های پررنگ ${t.title} است.`,`حال‌وهوای «${title}» تو را به تأمل دربارهٔ ${t.title} دعوت می‌کند.`];
+ const bridges=['در کنار این مضمون، شعر یادآور می‌شود که نگاه متعادل و رفتار سنجیده، راه عبور از ابهام را هموارتر می‌کند.','از سوی دیگر، این غزل ارزش مکث و دیدن جزئیات را یادآوری می‌کند؛ شتاب همیشه نشانهٔ قاطعیت نیست.','در خوانش این شعر، امید زمانی ثمربخش است که با آگاهی و مسئولیت همراه شود.'];
+ const endings=['این برداشت را چراغی برای فکر کردن بدان، نه حکمی قطعی درباره آینده.','پیام شعر را به انتخابی سنجیده در زندگی امروز تبدیل کن؛ اختیار تصمیم همچنان با توست.','فال را بهانه‌ای برای شناخت بهتر خواسته‌ات قرار بده و نتیجه را با واقع‌بینی دنبال کن.'];
+ const lineNote=firstBeyt?`تصویر آغازین شعر، «${firstBeyt}»، حال‌وهوای این پیام را شکل می‌دهد. `:'';
+ const secondText=second?`در لایهٔ دوم، نشانی از ${second.title} نیز دیده می‌شود. ${bridges[stableVariant(Number(poem.number)+3,bridges.length)]}`:'';
+ return `${openings[stableVariant(poem.number,openings.length)]} ${lineNote}${t.body} ${secondText} ${t.advice} ${t.wish} ${endings[stableVariant(Number(poem.number)+9,endings.length)]}`;
+}
+function toPersianDigits(v){return String(v).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[Number(d)]);}
+function showError(msg){$('error').style.display='block';$('error').textContent=msg;}
+function hideError(){$('error').style.display='none';}
+function toast(msg){const el=$('toast');el.textContent=msg;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2100);}
+function render(poem,{autoplay=true}={}){
+ current=poem;hideError();
+ $('number').textContent=`غزل شماره ${toPersianDigits(poem.number)} از ۴۹۵`;
+ $('poemTitle').textContent=String(poem.title||`غزل شماره ${poem.number}`).replace(/^غزل شماره\s*\d+\s*[–-]\s*/,'');
+ const verses=Array.isArray(poem.beyts)?poem.beyts:[];
+ const poemEl=$('poemText');poemEl.replaceChildren();
+ if(verses.length){for(const b of verses){const line=document.createElement('span');line.className='line';line.textContent=`${b.mesra1||''}　${b.mesra2||''}`;poemEl.appendChild(line);}}
+ else {poemEl.textContent=poem.poem_text||'متن این غزل در منبع داده پیدا نشد.';}
+ $('interpretText').textContent=makeInterpretation(poem);
+ const audio=$('audio');audio.pause();audio.currentTime=0;
+ audio.pause();audio.removeAttribute('src');audio.dataset.sourceIndex='0';audio.dataset.sources=JSON.stringify(AUDIO_URLS(poem.number));audio.src=AUDIO_URLS(poem.number)[0];audio.load();
+ $('audioHelp').textContent='دکلمهٔ این شماره از منبع صوتی بارگذاری می‌شود. اگر پخش خودکار مسدود شد، دکمه پخش را لمس کن.';
+ if(autoplay){const p=audio.play();if(p&&typeof p.catch==='function')p.catch(()=>{$('audioHelp').textContent='مرورگر اجازه پخش خودکار نداد؛ برای شنیدن غزل، دکمه پخش را لمس کن.';});}
+ $('loading').classList.add('hidden');
+}
+function randomPoem(){if(!ghazals.length)return null;let p=ghazals[Math.floor(Math.random()*ghazals.length)];if(ghazals.length>1&&previousNumber!==null){let tries=0;while(p.number===previousNumber&&tries<12){p=ghazals[Math.floor(Math.random()*ghazals.length)];tries++;}}previousNumber=p.number;return p;}
+async function loadData(){
+ $('loading').classList.remove('hidden');hideError();
+ let data=null;let cached=null;
+ try{cached=localStorage.getItem('yalda_hafez_495_v1');}catch(e){}
+ if(cached){try{const obj=JSON.parse(cached);if(Array.isArray(obj)&&obj.length>=490)data=obj;}catch(e){try{localStorage.removeItem('yalda_hafez_495_v1');}catch(_){}}}
+ let lastError=null;
+ if(!data){
+   for(const url of DATA_URLS){
+     try{
+       const res=await fetch(url,{cache:'no-store'});
+       if(!res.ok)throw new Error(`HTTP ${res.status} از ${url}`);
+       const parsed=await res.json();
+       if(!Array.isArray(parsed)||parsed.length<490)throw new Error('ساختار بانک غزل‌ها معتبر نیست');
+       data=parsed;
+       try{localStorage.setItem('yalda_hafez_495_v1',JSON.stringify(data));}catch(e){}
+       break;
+     }catch(e){lastError=e;}
+   }
+ }
+ if(!data){
+   if(location.protocol==='file:')throw new Error('برای اجرای این صفحه، آن را روی GitHub Pages منتشر کن یا با یک وب‌سرور محلی باز کن؛ باز کردن مستقیم با file:// ممکن است درخواست اینترنتی را مسدود کند. آخرین خطا: '+(lastError?.message||'Failed to fetch'));
+   throw new Error('دریافت بانک شعرها از CDN و مخزن عمومی انجام نشد. دسترسی شبکه به jsDelivr یا GitHub را بررسی کن و صفحه را دوباره بارگذاری کن. جزئیات: '+(lastError?.message||'Failed to fetch')); 
+ }
+ ghazals=data.filter(x=>x&&Number(x.number)>=1&&Number(x.number)<=495).sort((a,b)=>a.number-b.number);
+ if(ghazals.length!==495)throw new Error(`تعداد غزل‌های دریافتی ${ghazals.length} است، نه ۴۹۵.`);
+ $('countChip').textContent='۴۹۵ غزل آماده است';
+ const fixed=new URLSearchParams(location.search).get('g');const requested=Number(fixed);
+ let selected=Number.isInteger(requested)?ghazals.find(x=>Number(x.number)===requested):null;
+ if(!selected)selected=randomPoem();else previousNumber=selected.number;
+ render(selected,{autoplay:true});
+}
+$('newFortune').addEventListener('click',()=>{const p=randomPoem();if(p){render(p,{autoplay:true});history.replaceState(null,'',location.pathname);window.scrollTo({top:0,behavior:'smooth'});}});
+function shareText(){return `فال حافظ شب یلدا\n${current?.title||''}\n\n${current?.poem_text||''}\n\nبرداشت فال:\n${$('interpretText').textContent}\n\nشماره غزل: ${current?.number||''}`;}
+$('shareFortune').addEventListener('click',async()=>{if(!current)return;const url=new URL(location.href);url.searchParams.set('g',current.number);try{if(navigator.share){await navigator.share({title:'فال حافظ شب یلدا',text:shareText(),url:url.toString()});}else{await navigator.clipboard.writeText(url.toString());toast('پیوند همین فال کپی شد');}}catch(e){if(e.name!=='AbortError')toast('اشتراک‌گذاری در این مرورگر در دسترس نیست');}});
+$('copyFortune').addEventListener('click',async()=>{if(!current)return;try{await navigator.clipboard.writeText(shareText());toast('متن فال کپی شد');}catch(e){toast('کپی در این مرورگر پشتیبانی نمی‌شود');}});
+$('audio').addEventListener('error',()=>{
+ const audio=$('audio');
+ try{
+   const sources=JSON.parse(audio.dataset.sources||'[]');
+   const next=Number(audio.dataset.sourceIndex||0)+1;
+   if(current && next<sources.length){
+     audio.dataset.sourceIndex=String(next);
+     audio.src=sources[next];audio.load();
+     $('audioHelp').textContent='منبع صوتی اول در دسترس نبود؛ در حال امتحان منبع جایگزین…';
+   }else{$('audioHelp').textContent='فایل صوتی این غزل از منابع بیرونی در دسترس نیست؛ بعداً دوباره امتحان کن.';}
+ }catch(e){$('audioHelp').textContent='بارگذاری فایل صوتی انجام نشد؛ دکمه پخش را دوباره امتحان کن.';}
+});
+loadData().catch(err=>{ $('loading').classList.add('hidden'); showError('بارگذاری ۴۹۵ غزل انجام نشد. جزئیات: '+(err?.message||'خطای نامشخص')); $('poemTitle').textContent='برای باز شدن دیوان، اتصال اینترنت لازم است'; $('poemText').textContent='بانک شعرها در اولین ورود از منبع عمومی دریافت و در حافظه مرورگر ذخیره می‌شود. در صورت محدودیت شبکه، از اینترنت یا شبکه دیگری استفاده کن.'; });
+</script>
+</body>
+</html>
